@@ -2,18 +2,18 @@
 
 using ChameRozAP.ServiceManager;
 
-try
-{
-    
-    ChameRozManager chameRoz = new ChameRozManager();
+//try
+//{
+//    start 20 December 2025
+//    ChameRozManager chameRoz = new ChameRozManager();
+//    end 20 December 2026
+//    chameRoz.Start();
 
-    chameRoz.Start();
+//    Console.ReadKey();
 
-    Console.ReadKey();
-
-}
-catch (Exception e)
-{
-    ShowMessageAP.ShowMessageBoxAP(e.Message , "debug");
-    Console.ReadKey();
-}
+//}
+//catch (Exception e)
+//{
+//    ShowMessageAP.ShowMessageBoxAP(e.Message , "debug");
+//    Console.ReadKey();
+//}
